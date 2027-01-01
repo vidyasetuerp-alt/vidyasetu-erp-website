@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read the release notes for VidyaSetu ERP 2.0 and VidyaSetu ERP Sr. v1.08.">
+  <meta name="theme-color" content="#f5f7fc">
+  <title>What’s new | VidyaSetu</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/vs-tech.png" alt="VS Tech home" width="151" height="50"></a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="products.html">Products</a>
+        <a href="features.html">Features</a>
+        <a href="whats-new.html" aria-current="page">What’s new</a>
+        <a href="resources.html">Resources</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="downloads.html">Downloads</a>
+        <a class="button small" href="contact.html">Contact sales <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="standard-page">
+    <section class="section wrap" id="whats-new">
+      <header class="section-heading">
+        <p class="label">WHAT’S NEW</p><h1>VidyaSetu release notes</h1>
+        <div class="actions"><a class="button secondary" href="#erp-2-0">ERP 2.0</a><a class="button secondary" href="#erp-sr-1-08">ERP Sr. v1.08</a></div>
+      </header>
+      <article class="release-notes" id="erp-2-0">
+        <h2>What’s new in VidyaSetu ERP 2.0</h2>
+        <p>VidyaSetu ERP 2.0 is a major update to the offline-first Windows app for schools. It introduces a redesigned dashboard, fillable forms that schools can scan back into the app, and simpler fee and financial reports.</p>
+        <h3>Dashboard and workspace</h3>
+        <ul>
+          <li>View enrolment by class, average exam marks by class, attendance, and fee collections from the redesigned dashboard.</li>
+          <li>Filter by branch, class, or exam. Use quick actions to open admissions, attendance, fees, marks, and reports.</li>
+          <li>Work in one dashboard workspace with consistent forms, five modern themes, and updated branding.</li>
+          <li>Open the user manual directly from the <strong>Help</strong> button.</li>
+        </ul>
+        <h3>Admissions and academics</h3>
+        <ul>
+          <li>Generate numbered, fillable admission PDFs for <strong>Kindergarten</strong> and <strong>Class I &amp; above</strong>. Import a completed PDF or scan and review the recognised entries before saving.</li>
+          <li>Generate fillable KG colour-evaluation sheets and senior-class marksheets with attendance fields. Import completed sheets and review the results before saving them to the selected exam.</li>
+          <li>Import supported examination schedules from Excel or PDF. The Student WhatsApp workflow uses the selected exam and provides a formatted message preview.</li>
+          <li>Review and merge suspected duplicate student records, and edit roll numbers individually or by class.</li>
+        </ul>
+        <h3>Fees, receipts, and certificates</h3>
+        <ul>
+          <li>See one summary row per student in fee and financial receipt reports. Click a row to view individual fee heads and payment periods.</li>
+          <li>Preview, print, or save class-wise fee structures. Fee payment certificates fit all consolidated fee heads on one page.</li>
+          <li>View receipts in the full workspace with <strong>Fit page</strong> and <strong>Fit width</strong> controls. Direct PDF printing uses the embedded viewer.</li>
+          <li>Back up receipts in the background and restore from automatic SQLite backups or manual receipt exports.</li>
+          <li>Generate experience certificates with a residential address for current or former staff.</li>
+        </ul>
+        <h3>Reliability fixes</h3>
+        <ul>
+          <li>Switching dashboard exams no longer closes the app.</li>
+          <li>Fee receipts save all fee heads together, with safeguards against duplicate receipt numbers.</li>
+          <li>Financial-year archives are validated before restore. Attendance and marks have added protection against unintended overwrites.</li>
+        </ul>
+        <h3>Install or upgrade</h3>
+        <p>Download <code>VidyaSetuERP_Setup_v2.0.exe</code> from <strong>Assets</strong> on the <a class="link" href="https://github.com/vidyasetuerp-alt/vidyasetu-erp-website/releases/tag/v2.0">GitHub release page</a>. This installer is for the main app on <strong>64-bit Windows</strong> and is unsigned.</p>
+        <p>If upgrading from version 1.06, back up your school database and close VidyaSetu ERP before running setup.</p>
+        <div class="actions"><a class="link" href="docs/vidyasetu-erp-release-notes.pdf">View the PDF comparison with 1.06 <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="release-notes senior" id="erp-sr-1-08">
+        <h2>VidyaSetu ERP Sr. v1.08 — Two-Page Admission Forms &amp; OCR Import</h2>
+        <p>This release simplifies student admissions with fillable two-page forms, offline OCR scanning and automatic data entry.</p>
+        <h3>What’s new</h3>
+        <ul>
+          <li><strong>Two-page admission form</strong> for Classes VI–XII.</li>
+          <li><strong>Fillable PDF support</strong> for digital applications.</li>
+          <li><strong>Offline OCR import</strong> from scanned PDFs and images.</li>
+          <li><strong>Higher secondary academic details</strong>, including stream, language, MIL and four electives.</li>
+          <li><strong>Hostel facility details</strong> integrated into admission forms.</li>
+          <li><strong>Automatic page matching</strong> using unique form serial numbers.</li>
+          <li><strong>Import review screen</strong> to verify and correct recognized entries before saving.</li>
+          <li><strong>Improved validation</strong> for elective selections and incomplete forms.</li>
+        </ul>
+        <h3>Installation</h3>
+        <dl class="release-details">
+          <div><dt>Version</dt><dd>v1.08</dd></div>
+          <div><dt>Platform</dt><dd>Windows 64-bit</dd></div>
+          <div><dt>Installer</dt><dd><a class="link" href="https://github.com/vidyasetuerp-alt/vidyasetu-erp-website/releases/download/v1.08/VidyaSetuERPSr_Setup_v1.08.exe"><code>VidyaSetuERPSr_Setup_v1.08.exe</code></a></dd></div>
+          <div><dt>Size</dt><dd>60.75 MB</dd></div>
+          <div><dt>Runtime</dt><dd>.NET 8 included</dd></div>
+        </dl>
+        <p>Existing users should back up their database before upgrading.</p>
+        <h3>Testing</h3>
+        <p>All 67 automated feature checks passed. Filled PDFs and simulated scans were successfully tested. Physical handwriting recognition and clean installation testing remain pending.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img src="assets/vs-tech.png" alt="VS Tech home" width="151" height="50" loading="lazy"></a>
+    <p>&copy; 2026 VS Tech. All rights reserved.<br>Designed by VS Tech</p>
+    <a class="link" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+

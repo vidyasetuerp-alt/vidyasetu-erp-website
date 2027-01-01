@@ -5,7 +5,8 @@ Run the site with Node.js 24 or newer. In PowerShell, from the project folder:
     $env:ENQUIRY_ADMIN_PASSWORD = Read-Host 'Enter an inbox password (at least 16 characters)' -MaskInput
     node server.js
 
-- Website and form: http://127.0.0.1:8000/#contact
+- Homepage: http://127.0.0.1:8000/
+- Enquiry form: http://127.0.0.1:8000/contact.html
 - Owner inbox: http://127.0.0.1:8000/enquiries
 - Sign in as **admin** with the password you set above.
 

@@ -33,7 +33,8 @@ const types = {
   '.jpg': 'image/jpeg', '.pdf': 'application/pdf'
 };
 const publicFiles = new Set([
-  '/index.html', '/site.css', '/site.js', '/assets/vs-tech.png',
+  '/index.html', '/products.html', '/features.html', '/whats-new.html', '/resources.html', '/pricing.html', '/downloads.html', '/contact.html',
+  '/site.css', '/site.js', '/assets/vs-tech.png',
   '/assets/erp-dashboard.png', '/assets/erp-admission.png', '/assets/erp-reports.png', '/assets/erp-receipt.png', '/assets/erp-whatsapp.png', '/assets/sr-dashboard.png', '/assets/sr-class-setup.png', '/assets/sr-hostel.png', '/assets/sr-student-entry.png', '/assets/sr-startup.png',
   '/assets/vidyasetu-erp.png', '/assets/vidyasetu-erp-sr.png', '/docs/vidyasetu-erp-manual.pdf',
   '/docs/vidyasetu-erp-sr-manual.pdf', '/docs/vidyasetu-erp-release-notes.pdf'
